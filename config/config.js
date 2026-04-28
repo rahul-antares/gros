@@ -1,5 +1,4 @@
 const dotenv = require ('dotenv');
-const { extraSpin } = require('./actions');
 dotenv.config ({ debug: false, quiet: true });
 
 const networkConf = {

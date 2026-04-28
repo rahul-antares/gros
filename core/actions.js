@@ -1,7 +1,7 @@
 const colors = require('colors');
-const { getOrThrow } = require('./cache-mgr');
-const Config     = require ('./config');
-const HttpClient = require ('./http-client');
+const { getOrThrow } = require('../util/cache-mgr');
+const Config     = require ('../config/config');
+const HttpClient = require ('../util/http-client');
 
 function formatArray(arr, keys, title = "", sep = ", ", resetAlternateColor = false) {
     if (!arr || !arr.length) return "";

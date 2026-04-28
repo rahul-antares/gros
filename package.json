@@ -1,0 +1,24 @@
+{
+  "name": "gros",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rahul-antares/gros.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rahul-antares/gros/issues"
+  },
+  "homepage": "https://github.com/rahul-antares/gros#readme",
+  "dependencies": {
+    "colors": "^1.4.0",
+    "commander": "^14.0.3",
+    "dotenv": "^17.4.2"
+  }
+}

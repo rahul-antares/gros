@@ -1,9 +1,9 @@
 #!/bin/env node
 
 const colors       = require('colors');
-// const { program }  = require('commander');
-const Execute      = require ('./exec');
-const CacheMgr     = require ('./cache-mgr');
+const { program }  = require('commander');
+const Execute      = require ('./core/exec');
+const CacheMgr     = require ('./util/cache-mgr');
 
 // function myParseInt(value) {
 //     const parsedValue = parseInt(value, 10);

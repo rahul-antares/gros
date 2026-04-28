@@ -1,7 +1,7 @@
 const colors = require('colors');
 const Actions = require ('./actions');
-const CacheMgr = require('./cache-mgr');
-const Config = require('./config');
+const CacheMgr = require('../util/cache-mgr');
+const Config = require('../config/config');
 
 function assert(condition, msg) {
     if (!condition) throw new Error(msg);
