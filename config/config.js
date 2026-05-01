@@ -1,5 +1,5 @@
 const dotenv = require ('dotenv');
-dotenv.config ({ debug: false, quiet: true });
+dotenv.config ({ path: './config/.env', debug: false, quiet: true });
 
 const networkConf = {
     username    : process.env.UserName,

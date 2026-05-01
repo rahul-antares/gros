@@ -240,10 +240,10 @@ async function history () {
             // x = await history ();
 
             x = await play ();
-            x = await next ();
+            // x = await next ();
             x = await finish ();
 
-            x = await extraSpin (20);
+            // x = await extraSpin (20);
             // x = await finish ();
         } catch (err) {
             // x = await finish ();
